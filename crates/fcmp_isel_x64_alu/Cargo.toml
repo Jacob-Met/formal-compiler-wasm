@@ -1,0 +1,12 @@
+[package]
+name = "fcmp_isel_x64_alu"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+
+[dependencies]
+fcmp_abi = { path = "../fcmp_abi" }
+fcmp_ssa_ir = { path = "../fcmp_ssa_ir" }
+fcmp_strength_reduce = { path = "../fcmp_strength_reduce" }
+fcmp_instr_scalar = { path = "../fcmp_instr_scalar" }
+fcmp_fuel_insert = { path = "../fcmp_fuel_insert" }

@@ -1,0 +1,15 @@
+[package]
+name = "fcmp_disasm_verify"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+fcmp_abi = { path = "../fcmp_abi" }
+fcmp_mach_ir = { path = "../fcmp_mach_ir" }
+
+[dev-dependencies]
+fcmp_isel_arm64_alu = { path = "../fcmp_isel_arm64_alu" }
+fcmp_isel_arm64_neon = { path = "../fcmp_isel_arm64_neon" }
+fcmp_isel_x64_alu = { path = "../fcmp_isel_x64_alu" }
+fcmp_strength_reduce = { path = "../fcmp_strength_reduce" }
+fcmp_shadow_vm = { path = "../fcmp_shadow_vm" }

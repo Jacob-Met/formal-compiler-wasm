@@ -1,0 +1,22 @@
+[package]
+name = "fcmp_ir_interp"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+
+[dependencies]
+fcmp_abi = { path = "../fcmp_abi" }
+fcmp_cfg_lifter = { path = "../fcmp_cfg_lifter" }
+fcmp_global_init_valid = { path = "../fcmp_global_init_valid" }
+fcmp_mem_table_valid = { path = "../fcmp_mem_table_valid" }
+fcmp_interp_alu = { path = "../fcmp_interp_alu" }
+fcmp_interp_mem = { path = "../fcmp_interp_mem" }
+fcmp_interp_simd = { path = "../fcmp_interp_simd" }
+fcmp_instr_scalar = { path = "../fcmp_instr_scalar" }
+fcmp_instr_simd128 = { path = "../fcmp_instr_simd128" }
+fcmp_fuel_model = { path = "../fcmp_fuel_model" }
+
+fcmp_leb128 = { path = "../fcmp_leb128" }
+
+[dev-dependencies]
+fcmp_shadow_vm = { path = "../fcmp_shadow_vm" }

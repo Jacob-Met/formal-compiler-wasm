@@ -1,0 +1,13 @@
+[package]
+name = "fcmp_multivalue_abi"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+[dependencies]
+fcmp_abi = {path = "../fcmp_abi"}
+fcmp_cfg_lifter = {path = "../fcmp_cfg_lifter"}
+fcmp_abi_calling_conv = {path = "../fcmp_abi_calling_conv"}
+[dev-dependencies]
+fcmp_ir_interp = {path = "../fcmp_ir_interp"}
+fcmp_arm64_emu = {path = "../fcmp_arm64_emu"}
+fcmp_interp_mem = {path = "../fcmp_interp_mem"}

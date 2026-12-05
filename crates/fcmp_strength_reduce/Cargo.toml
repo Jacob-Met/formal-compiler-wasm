@@ -1,0 +1,17 @@
+[package]
+name = "fcmp_strength_reduce"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Exact constant integer division lowering with source-fuel and trap preservation"
+[dependencies]
+fcmp_abi = { path = "../fcmp_abi" }
+fcmp_ssa_ir = { path = "../fcmp_ssa_ir" }
+fcmp_ir_interp = { path = "../fcmp_ir_interp" }
+fcmp_fuel_insert = { path = "../fcmp_fuel_insert" }
+fcmp_cfg_lifter = { path = "../fcmp_cfg_lifter" }
+fcmp_instr_scalar = { path = "../fcmp_instr_scalar" }
+
+[dev-dependencies]
+fcmp_interp_alu = { path = "../fcmp_interp_alu" }
+fcmp_instcombine = { path = "../fcmp_instcombine" }

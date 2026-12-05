@@ -1,0 +1,19 @@
+[package]
+name = "fcmp_spec_gen_core"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+
+[dependencies]
+fcmp_abi = { path = "../fcmp_abi" }
+fcmp_wat_encoder = { path = "../fcmp_wat_encoder" }
+fcmp_typecheck_suite = { path = "../fcmp_typecheck_suite" }
+
+[dev-dependencies]
+fcmp_module_sections = { path = "../fcmp_module_sections" }
+fcmp_ctrl_validator = { path = "../fcmp_ctrl_validator" }
+fcmp_instr_scalar = { path = "../fcmp_instr_scalar" }
+fcmp_interp_alu = { path = "../fcmp_interp_alu" }
+fcmp_interp_mem = { path = "../fcmp_interp_mem" }
+fcmp_global_init_valid = { path = "../fcmp_global_init_valid" }
+fcmp_instr_simd128 = { path = "../fcmp_instr_simd128" }

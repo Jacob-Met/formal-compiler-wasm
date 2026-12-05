@@ -1,0 +1,17 @@
+[package]
+name = "fcmp_x64_jit_exec"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+
+[dependencies]
+fcmp_abi = { path = "../fcmp_abi" }
+fcmp_abi_calling_conv = { path = "../fcmp_abi_calling_conv" }
+fcmp_interp_mem = { path = "../fcmp_interp_mem" }
+fcmp_isel_x64_alu = { path = "../fcmp_isel_x64_alu" }
+fcmp_instr_scalar = { path = "../fcmp_instr_scalar" }
+fcmp_module_sections = { path = "../fcmp_module_sections" }
+fcmp_leb128 = { path = "../fcmp_leb128" }
+
+[dev-dependencies]
+fcmp_strength_reduce = { path = "../fcmp_strength_reduce" }

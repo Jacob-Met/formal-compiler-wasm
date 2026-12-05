@@ -1,0 +1,20 @@
+[package]
+name = "fcmp_arm64_emu"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+
+[dependencies]
+fcmp_abi = { path = "../fcmp_abi" }
+fcmp_interp_mem = { path = "../fcmp_interp_mem" }
+fcmp_abi_calling_conv = { path = "../fcmp_abi_calling_conv" }
+fcmp_isel_arm64_alu = { path = "../fcmp_isel_arm64_alu" }
+fcmp_mach_ir = { path = "../fcmp_mach_ir" }
+fcmp_ir_interp = { path = "../fcmp_ir_interp" }
+
+fcmp_isel_arm64_neon = { path = "../fcmp_isel_arm64_neon" }
+
+[dev-dependencies]
+fcmp_instr_scalar = { path = "../fcmp_instr_scalar" }
+fcmp_shadow_vm = { path = "../fcmp_shadow_vm" }
+fcmp_instr_simd128 = { path = "../fcmp_instr_simd128" }

@@ -1,0 +1,15 @@
+[package]
+name = "fcmp_liveness"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+
+[dependencies]
+fcmp_abi = { path = "../fcmp_abi" }
+fcmp_domtree = { path = "../fcmp_domtree" }
+fcmp_mach_ir = { path = "../fcmp_mach_ir" }
+
+[dev-dependencies]
+fcmp_ir_interp = { path = "../fcmp_ir_interp" }
+fcmp_ssa_ir = { path = "../fcmp_ssa_ir" }
+fcmp_shadow_vm = { path = "../fcmp_shadow_vm" }

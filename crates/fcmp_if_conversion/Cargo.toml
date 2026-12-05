@@ -1,0 +1,11 @@
+[package]
+name = "fcmp_if_conversion"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+fcmp_instr_scalar = { path = "../fcmp_instr_scalar" }
+fcmp_abi = { path = "../fcmp_abi" }
+fcmp_ir_interp = { path = "../fcmp_ir_interp" }
+fcmp_ssa_ir = { path = "../fcmp_ssa_ir" }
+fcmp_tv_smt_checker = { path = "../fcmp_tv_smt_checker" }

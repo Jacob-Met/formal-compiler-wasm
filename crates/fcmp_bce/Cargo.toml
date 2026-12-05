@@ -1,0 +1,17 @@
+[package]
+name = "fcmp_bce"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+fcmp_abi = { path = "../fcmp_abi" }
+fcmp_ssa_ir = { path = "../fcmp_ssa_ir" }
+fcmp_domtree = { path = "../fcmp_domtree" }
+fcmp_ir_interp = { path = "../fcmp_ir_interp" }
+fcmp_known_bits = { path = "../fcmp_known_bits" }
+fcmp_mem_table_valid = { path = "../fcmp_mem_table_valid" }
+fcmp_instr_scalar = { path = "../fcmp_instr_scalar" }
+fcmp_instr_simd128 = { path = "../fcmp_instr_simd128" }
+
+[dev-dependencies]
+fcmp_shadow_vm = { path = "../fcmp_shadow_vm" }

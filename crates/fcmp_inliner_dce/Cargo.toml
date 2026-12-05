@@ -1,0 +1,11 @@
+[package]
+name = "fcmp_inliner_dce"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+
+[dependencies]
+fcmp_abi = { path = "../fcmp_abi" }
+fcmp_ssa_ir = { path = "../fcmp_ssa_ir" }
+fcmp_cfg_lifter = { path = "../fcmp_cfg_lifter" }
+fcmp_ir_interp = { path = "../fcmp_ir_interp" }

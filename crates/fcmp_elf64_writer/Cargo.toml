@@ -1,0 +1,20 @@
+[package]
+name = "fcmp_elf64_writer"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+
+[dependencies]
+fcmp_abi = { path = "../fcmp_abi" }
+fcmp_mach_ir = { path = "../fcmp_mach_ir" }
+fcmp_isel_arm64_alu = { path = "../fcmp_isel_arm64_alu" }
+
+fcmp_global_init_valid = { path = "../fcmp_global_init_valid" }
+fcmp_mem_table_valid = { path = "../fcmp_mem_table_valid" }
+
+[dev-dependencies]
+fcmp_arm64_emu = { path="../fcmp_arm64_emu" }
+fcmp_interp_mem = { path="../fcmp_interp_mem" }
+fcmp_isel_x64_alu = { path = "../fcmp_isel_x64_alu" }
+fcmp_strength_reduce = { path = "../fcmp_strength_reduce" }
+fcmp_ir_interp = { path = "../fcmp_ir_interp" }

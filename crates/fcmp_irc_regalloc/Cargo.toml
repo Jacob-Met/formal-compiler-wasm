@@ -1,0 +1,14 @@
+[package]
+name = "fcmp_irc_regalloc"
+edition = "2021"
+version = "0.1.0"
+license = "Apache-2.0"
+
+[dependencies]
+fcmp_abi = { path = "../fcmp_abi" }
+fcmp_mach_ir = { path = "../fcmp_mach_ir" }
+
+[dev-dependencies]
+fcmp_regalloc_checker = { path = "../fcmp_regalloc_checker" }
+fcmp_shadow_vm = { path = "../fcmp_shadow_vm" }
+fcmp_instr_scalar = { path = "../fcmp_instr_scalar" }

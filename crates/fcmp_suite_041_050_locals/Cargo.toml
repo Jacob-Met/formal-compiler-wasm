@@ -1,0 +1,20 @@
+[package]
+name = "fcmp_suite_041_050_locals"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+fcmp_abi = { path = "../fcmp_abi" }
+fcmp_wat_encoder = { path = "../fcmp_wat_encoder" }
+fcmp_shadow_vm = { path = "../fcmp_shadow_vm" }
+fcmp_mach_ir = { path = "../fcmp_mach_ir" }
+fcmp_liveness = { path = "../fcmp_liveness" }
+fcmp_irc_regalloc = { path = "../fcmp_irc_regalloc" }
+fcmp_linear_scan = { path = "../fcmp_linear_scan" }
+fcmp_regalloc_checker = { path = "../fcmp_regalloc_checker" }
+fcmp_spill_coalesce = { path = "../fcmp_spill_coalesce" }
+fcmp_instr_scalar = { path = "../fcmp_instr_scalar" }
+fcmp_instr_simd128 = { path = "../fcmp_instr_simd128" }
+fcmp_module_sections = { path = "../fcmp_module_sections" }
+[dev-dependencies]
+fcmp_emit_x64 = { path = "../fcmp_emit_x64" }

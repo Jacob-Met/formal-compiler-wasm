@@ -1,0 +1,14 @@
+[package]
+name = "fcmp_call_indirect_cg"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+fcmp_abi = { path = "../fcmp_abi" }
+fcmp_isel_x64_alu = { path = "../fcmp_isel_x64_alu" }
+fcmp_isel_arm64_alu = { path = "../fcmp_isel_arm64_alu" }
+fcmp_instr_scalar = { path = "../fcmp_instr_scalar" }
+
+[dev-dependencies]
+fcmp_arm64_emu = { path = "../fcmp_arm64_emu" }
+fcmp_interp_mem = { path = "../fcmp_interp_mem" }

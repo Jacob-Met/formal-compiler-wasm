@@ -1,0 +1,13 @@
+[package]
+name = "fcmp_isel_x64_simd"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+
+[dependencies]
+fcmp_abi = { path = "../fcmp_abi" }
+fcmp_instr_simd128 = { path = "../fcmp_instr_simd128" }
+fcmp_ssa_ir = { path = "../fcmp_ssa_ir" }
+
+[dev-dependencies]
+fcmp_ir_interp = { path = "../fcmp_ir_interp" }

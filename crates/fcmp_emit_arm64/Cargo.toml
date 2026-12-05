@@ -1,0 +1,14 @@
+[package]
+name = "fcmp_emit_arm64"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+fcmp_abi = { path = "../fcmp_abi" }
+fcmp_mach_ir = { path = "../fcmp_mach_ir" }
+fcmp_isel_arm64_alu = { path = "../fcmp_isel_arm64_alu" }
+fcmp_isel_arm64_neon = { path = "../fcmp_isel_arm64_neon" }
+
+[dev-dependencies]
+fcmp_disasm_verify = { path = "../fcmp_disasm_verify" }
+fcmp_shadow_vm = { path = "../fcmp_shadow_vm" }

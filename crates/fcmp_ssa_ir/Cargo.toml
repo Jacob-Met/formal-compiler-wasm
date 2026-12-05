@@ -1,0 +1,13 @@
+[package]
+name = "fcmp_ssa_ir"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+fcmp_abi = { path = "../fcmp_abi" }
+fcmp_instr_scalar = { path = "../fcmp_instr_scalar" }
+fcmp_instr_simd128 = { path = "../fcmp_instr_simd128" }
+fcmp_cfg_lifter = { path = "../fcmp_cfg_lifter" }
+
+[dev-dependencies]
+fcmp_interp_alu = { path = "../fcmp_interp_alu" }

@@ -1,0 +1,17 @@
+[package]
+name = "fcmp_eclass_gvn"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+fcmp_abi = { path = "../fcmp_abi" }
+fcmp_domtree = { path = "../fcmp_domtree" }
+fcmp_global_init_valid = { path = "../fcmp_global_init_valid" }
+fcmp_instr_scalar = { path = "../fcmp_instr_scalar" }
+fcmp_instr_simd128 = { path = "../fcmp_instr_simd128" }
+fcmp_ir_interp = { path = "../fcmp_ir_interp" }
+fcmp_leb128 = { path = "../fcmp_leb128" }
+fcmp_ssa_ir = { path = "../fcmp_ssa_ir" }
+
+[dev-dependencies]
+fcmp_shadow_vm = { path = "../fcmp_shadow_vm" }

@@ -1,0 +1,21 @@
+[package]
+name = "fcmp_br_table_cg"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+fcmp_abi = { path = "../fcmp_abi" }
+fcmp_mach_ir = { path = "../fcmp_mach_ir" }
+fcmp_global_init_valid = { path = "../fcmp_global_init_valid" }
+fcmp_mem_table_valid = { path = "../fcmp_mem_table_valid" }
+fcmp_emit_arm64 = { path = "../fcmp_emit_arm64" }
+fcmp_emit_x64 = { path = "../fcmp_emit_x64" }
+fcmp_isel_arm64_alu = { path = "../fcmp_isel_arm64_alu" }
+fcmp_isel_x64_alu = { path = "../fcmp_isel_x64_alu" }
+
+[dev-dependencies]
+fcmp_shadow_vm = { path = "../fcmp_shadow_vm" }
+fcmp_arm64_emu = { path = "../fcmp_arm64_emu" }
+fcmp_disasm_verify = { path = "../fcmp_disasm_verify" }
+fcmp_instr_scalar = { path = "../fcmp_instr_scalar" }
+fcmp_interp_mem = { path = "../fcmp_interp_mem" }

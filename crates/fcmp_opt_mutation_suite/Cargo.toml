@@ -1,0 +1,17 @@
+[package]
+name = "fcmp_opt_mutation_suite"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+
+[dependencies]
+fcmp_abi = { path = "../fcmp_abi" }
+fcmp_load_forwarding = { path = "../fcmp_load_forwarding" }
+fcmp_dse = { path = "../fcmp_dse" }
+fcmp_bce = { path = "../fcmp_bce" }
+fcmp_opt_pipeline = { path = "../fcmp_opt_pipeline" }
+fcmp_cfg_lifter = { path = "../fcmp_cfg_lifter" }
+fcmp_instr_scalar = { path = "../fcmp_instr_scalar" }
+fcmp_fuel_insert = { path = "../fcmp_fuel_insert" }
+fcmp_ir_interp = { path = "../fcmp_ir_interp" }
+fcmp_shadow_vm = { path = "../fcmp_shadow_vm" }

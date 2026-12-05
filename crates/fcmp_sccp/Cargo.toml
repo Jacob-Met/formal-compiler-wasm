@@ -1,0 +1,12 @@
+[package]
+name = "fcmp_sccp"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+fcmp_abi = { path = "../fcmp_abi" }
+fcmp_interp_alu = { path = "../fcmp_interp_alu" }
+fcmp_ssa_ir = { path = "../fcmp_ssa_ir" }
+fcmp_ir_interp = { path = "../fcmp_ir_interp" }
+fcmp_instr_scalar = { path = "../fcmp_instr_scalar" }
+fcmp_instr_simd128 = { path = "../fcmp_instr_simd128" }

@@ -1,0 +1,11 @@
+[package]
+name = "fcmp_licm"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+
+[dependencies]
+fcmp_abi = { path = "../fcmp_abi" }
+fcmp_ssa_ir = { path = "../fcmp_ssa_ir" }
+fcmp_domtree = { path = "../fcmp_domtree" }
+fcmp_ir_interp = { path = "../fcmp_ir_interp" }

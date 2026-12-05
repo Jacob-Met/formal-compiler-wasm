@@ -1,0 +1,10 @@
+[package]
+name = "fcmp_global_init_valid"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+
+[dependencies]
+fcmp_abi = { path = "../fcmp_abi" }
+fcmp_module_sections = { path = "../fcmp_module_sections" }
+fcmp_instr_scalar = { path = "../fcmp_instr_scalar" }

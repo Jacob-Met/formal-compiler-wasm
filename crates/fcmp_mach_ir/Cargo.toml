@@ -1,0 +1,12 @@
+[package]
+name = "fcmp_mach_ir"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+fcmp_abi = { path = "../fcmp_abi" }
+fcmp_ssa_ir = { path = "../fcmp_ssa_ir" }
+
+[dev-dependencies]
+fcmp_ir_interp = { path = "../fcmp_ir_interp" }
+fcmp_shadow_vm = { path = "../fcmp_shadow_vm" }

@@ -1,0 +1,19 @@
+[package]
+name = "fcmp_shadow_vm"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+
+[dependencies]
+fcmp_abi = { path = "../fcmp_abi" }
+fcmp_ctrl_validator = { path = "../fcmp_ctrl_validator" }
+fcmp_type_stack = { path = "../fcmp_type_stack" }
+fcmp_mem_table_valid = { path = "../fcmp_mem_table_valid" }
+fcmp_global_init_valid = { path = "../fcmp_global_init_valid" }
+fcmp_simd_validator = { path = "../fcmp_simd_validator" }
+fcmp_instr_simd128 = { path = "../fcmp_instr_simd128" }
+fcmp_leb128 = { path = "../fcmp_leb128" }
+fcmp_instr_scalar = { path = "../fcmp_instr_scalar" }
+fcmp_interp_alu = { path = "../fcmp_interp_alu" }
+fcmp_interp_simd = { path = "../fcmp_interp_simd" }
+fcmp_fuel_model = { path = "../fcmp_fuel_model" }

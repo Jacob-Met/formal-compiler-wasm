@@ -1,0 +1,13 @@
+[package]
+name = "fcmp_emit_x64"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+fcmp_abi = { path = "../fcmp_abi" }
+fcmp_mach_ir = { path = "../fcmp_mach_ir" }
+fcmp_isel_x64_alu = { path = "../fcmp_isel_x64_alu" }
+fcmp_isel_x64_simd = { path = "../fcmp_isel_x64_simd" }
+
+[dev-dependencies]
+fcmp_instr_scalar = { path = "../fcmp_instr_scalar" }

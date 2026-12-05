@@ -1,0 +1,8 @@
+[package]
+name = "fcmp_critical_edge"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+fcmp_abi = { path = "../fcmp_abi" }
+fcmp_instr_scalar = { path = "../fcmp_instr_scalar" }

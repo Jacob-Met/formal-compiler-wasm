@@ -1,0 +1,20 @@
+[package]
+name = "fcmp_opt_pipeline"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+
+[dependencies]
+fcmp_abi = { path = "../fcmp_abi" }
+fcmp_cfg_lifter = { path = "../fcmp_cfg_lifter" }
+fcmp_fuel_insert = { path = "../fcmp_fuel_insert" }
+fcmp_critical_edge = { path = "../fcmp_critical_edge" }
+fcmp_eclass_gvn = { path = "../fcmp_eclass_gvn" }
+fcmp_sccp = { path = "../fcmp_sccp" }
+fcmp_strength_reduce = { path = "../fcmp_strength_reduce" }
+fcmp_instcombine = { path = "../fcmp_instcombine" }
+fcmp_licm = { path = "../fcmp_licm" }
+fcmp_ssa_ir = { path = "../fcmp_ssa_ir" }
+fcmp_ir_interp = { path = "../fcmp_ir_interp" }
+fcmp_instr_scalar = { path = "../fcmp_instr_scalar" }
+fcmp_domtree = { path = "../fcmp_domtree" }

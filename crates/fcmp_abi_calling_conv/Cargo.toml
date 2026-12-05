@@ -1,0 +1,15 @@
+[package]
+name = "fcmp_abi_calling_conv"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+fcmp_abi = { path = "../fcmp_abi" }
+fcmp_mach_ir = { path = "../fcmp_mach_ir" }
+fcmp_linear_scan = { path = "../fcmp_linear_scan" }
+fcmp_irc_regalloc = { path = "../fcmp_irc_regalloc" }
+fcmp_spill_coalesce = { path = "../fcmp_spill_coalesce" }
+
+[dev-dependencies]
+fcmp_shadow_vm = { path = "../fcmp_shadow_vm" }
+fcmp_instr_scalar = { path = "../fcmp_instr_scalar" }

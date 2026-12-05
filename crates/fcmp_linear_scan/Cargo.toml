@@ -1,0 +1,13 @@
+[package]
+name = "fcmp_linear_scan"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+fcmp_abi = { path = "../fcmp_abi" }
+fcmp_mach_ir = { path = "../fcmp_mach_ir" }
+
+[dev-dependencies]
+fcmp_regalloc_checker = { path = "../fcmp_regalloc_checker" }
+fcmp_instr_scalar = { path = "../fcmp_instr_scalar" }
+fcmp_shadow_vm = { path = "../fcmp_shadow_vm" }

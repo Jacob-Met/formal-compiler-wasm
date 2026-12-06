@@ -1,3 +1,15 @@
+[package]
+name = "formal_compiler_wasm"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Optimizing WebAssembly-to-x86_64 and AArch64 SSA compiler in Rust with 16 Lean 4 soundness proof modules"
+repository = "https://github.com/Jacob-Met/formal-compiler-wasm"
+homepage = "https://hamon.works"
+readme = "README.md"
+keywords = ["webassembly", "compiler", "ssa", "lean4", "formal-verification"]
+categories = ["compilers", "wasm", "development-tools"]
+
 [workspace]
 resolver = "2"
 members = [".", "crates/*"]
@@ -8,15 +20,21 @@ opt-level = 2
 [profile.test]
 opt-level = 2
 
-[profile.dev.package."*"]
-opt-level = 2
-
-[package]
-name = "formal-compiler-wasm"
-version = "0.1.0"
-edition = "2021"
-license = "Apache-2.0"
-description = "Optimizing WebAssembly-to-x86_64/AArch64 SSA compiler with Lean 4.36.0 soundness proofs"
-
 [dependencies]
 fcmp_abi = { path = "crates/fcmp_abi" }
+fcmp_arm64_emu = { path = "crates/fcmp_arm64_emu" }
+fcmp_cfg_lifter = { path = "crates/fcmp_cfg_lifter" }
+fcmp_elf64_writer = { path = "crates/fcmp_elf64_writer" }
+fcmp_emit_arm64 = { path = "crates/fcmp_emit_arm64" }
+fcmp_emit_x64 = { path = "crates/fcmp_emit_x64" }
+fcmp_interp_mem = { path = "crates/fcmp_interp_mem" }
+fcmp_ir_interp = { path = "crates/fcmp_ir_interp" }
+fcmp_irc_regalloc = { path = "crates/fcmp_irc_regalloc" }
+fcmp_mach_ir = { path = "crates/fcmp_mach_ir" }
+fcmp_opt_pipeline = { path = "crates/fcmp_opt_pipeline" }
+fcmp_ssa_ir = { path = "crates/fcmp_ssa_ir" }
+fcmp_tv_smt_checker = { path = "crates/fcmp_tv_smt_checker" }
+fcmp_wat_encoder = { path = "crates/fcmp_wat_encoder" }
+
+[target.'cfg(all(target_os = "linux", target_arch = "x86_64"))'.dependencies]
+fcmp_x64_jit_exec = { path = "crates/fcmp_x64_jit_exec" }

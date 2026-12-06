@@ -61,7 +61,7 @@ entire optimizing compiler or arbitrary Wasm programs.
 
 ## Reproducible validation
 
-Run cargo test -p fcmp_tv_smt_checker --offline --all-targets, then the unchanged
+Run cargo test -p fcmp_tv_smt_checker --all-targets, then the unchanged
 repository `cargo test --workspace --locked`.
 
 The tests include 6,400 exhaustive four-bit arithmetic pairs over 25 operations,
@@ -76,5 +76,4 @@ prefix/mutation cases are rejected without panic.
 A local source mutation that removed final-memory differences from the proof
 query was killed by the partial-store/trap-memory test, then restored. The guard
 also rejects a real deleted fuel update, pass errors, unwind after graph mutation,
-and a replacement executable with no source functions. These are semantic tests,
-not hardcoded verdicts or skipped verification commands.
+and a replacement executable with no source functions. 

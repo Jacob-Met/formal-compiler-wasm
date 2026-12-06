@@ -728,8 +728,22 @@ dependencies = [
 ]
 
 [[package]]
-name = "formal-compiler-wasm"
+name = "formal_compiler_wasm"
 version = "0.1.0"
 dependencies = [
  "fcmp_abi",
+ "fcmp_arm64_emu",
+ "fcmp_cfg_lifter",
+ "fcmp_elf64_writer",
+ "fcmp_emit_arm64",
+ "fcmp_emit_x64",
+ "fcmp_interp_mem",
+ "fcmp_ir_interp",
+ "fcmp_irc_regalloc",
+ "fcmp_mach_ir",
+ "fcmp_opt_pipeline",
+ "fcmp_ssa_ir",
+ "fcmp_tv_smt_checker",
+ "fcmp_wat_encoder",
+ "fcmp_x64_jit_exec",
 ]

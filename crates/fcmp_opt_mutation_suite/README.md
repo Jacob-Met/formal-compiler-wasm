@@ -51,10 +51,9 @@ not an input fuzzer.
 ## Run
 
 ```sh
-cargo test -p fcmp_opt_mutation_suite --offline --all-targets -- --nocapture
+cargo test -p fcmp_opt_mutation_suite --all-targets -- --nocapture
 ```
 
 The integration audit emits its generated counterexamples, seed-independent
 symbolic models, observation counts and largest BDD. It rejects a missed
-mutation instead of lowering the required kill rate. Disabling an actual SSA
-rewrite is also tested as an external source-mutation check during verification.
+mutation instead of lowering the required kill rate. 
